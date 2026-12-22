@@ -48,7 +48,7 @@ export default function HomeView({
             onClick={onOpenProfile}
             aria-label="Open Your Profile"
           >
-            <img src="/avatar.png" alt={profile.name} className="avatar-img" />
+            <img src={`${import.meta.env.BASE_URL}avatar.png`} alt={profile.name} className="avatar-img" />
           </button>
         </div>
       </header>

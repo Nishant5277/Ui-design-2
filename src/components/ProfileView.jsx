@@ -85,7 +85,7 @@ export default function ProfileView({
         <section className="card profile-hero-card">
           <div className="profile-avatar-ring">
             <div className="profile-avatar-inner">
-              <img src="/avatar.png" alt={profile.name} className="avatar-img" />
+              <img src={`${import.meta.env.BASE_URL}avatar.png`} alt={profile.name} className="avatar-img" />
             </div>
             <span className="level-badge" aria-label={`Level ${profile.level}`}>
               {profile.level}
